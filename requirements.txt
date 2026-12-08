@@ -1,0 +1,12 @@
+streamlit
+fastapi
+uvicorn
+google-genai
+sqlalchemy
+mysql-connector-python
+python-dotenv
+sentence-transformers
+faiss-cpu
+networkx
+pyvis
+pandas
